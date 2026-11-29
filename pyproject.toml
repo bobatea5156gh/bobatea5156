@@ -13,6 +13,9 @@ dependencies = [
     "matplotlib",
     "polars>=1.44.2",
     "statsmodels>=0.15.0",
+    "scikit-learn>=1.9.1",
+    "onnx>=1.23.2",
+    "onnxruntime>=1.32.0",
 ]
 
 [tool.maturin]
