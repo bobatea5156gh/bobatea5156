@@ -38,5 +38,6 @@ build-backend = "maturin"
 [dependency-groups]
 dev = [
     "build>=1.6.1",
+    "ipykernel>=7.4.0",
     "twine>=7.0.0",
 ]
